@@ -1,13 +1,17 @@
 Interacting with the terrain is done through the static Voxelmetric class. You can call Voxelmetric functions from any c# script in the same unity project.
 
 Example destroying the block clicked on:
-```
+```c#
 if (Input.GetMouseButtonDown(0))
 {
     RaycastHit hit;
-    var mousePos = Camera.main.ScreenToWorldPoint(new Vector3(Input.mousePosition.x, Input.mousePosition.y, 10));
+    var mousePos = Camera.main.ScreenToWorldPoint(new Vector3(
+        Input.mousePosition.x,
+        Input.mousePosition.y,
+        10
+    ));
 
-    if (Physics.Raycast(Camera.main.transform.position, mousePos - Camera.main.transform.position, out hit, 100))
+    if (Physics.Raycast(transform.position, mousePos - transform.position, out hit, 100))
     {
         Voxelmetric.SetBlock(hit, Block.Air);
     }
