@@ -11,7 +11,9 @@ if (Input.GetMouseButtonDown(0))
         10
     ));
 
-    if (Physics.Raycast(transform.position, mousePos - transform.position, out hit, 100))
+    Vector3 direction = mousePos - transform.position;
+
+    if (Physics.Raycast(transform.position, direction, out hit, 100))
     {
         Voxelmetric.SetBlock(hit, Block.Air);
     }
