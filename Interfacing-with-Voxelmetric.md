@@ -35,18 +35,21 @@ Returns the position of the block hit by a raycast.
 ###### Voxelmetric.SetBlock(RaycastHit hit, Block block, bool adjacent = false)
 Replaces a block at the end of a raycast with a given block. Set adjacent to true for placing a block.
 
-###### Voxelmetric.SetBlock(BlockPos pos, World world, Block block)
+###### Voxelmetric.SetBlock(BlockPos pos, Block block)
 Replaces the block at the given coordinates with a given block.
 
 ###### Voxelmetric.GetBlock(RaycastHit hit)
 Gets the block hit by a raycast.
 
-###### Voxelmetric.GetBlock(BlockPos pos, World world)
+###### Voxelmetric.GetBlock(BlockPos pos)
 Gets the block at the given coordinates.
+
+###### Voxelmetric.SaveAll()
+Saves all currently loaded chunks to files (unloaded chunks are saved automatically) and returns a SaveProgress object so you can see how much has saved. Use .GetProgress() on the SaveProgress object to get a percentage progress indication, saving is only complete once this progress reaches 100.
 
 
 Demo
 ------
-The VoxelmetricEXample class uses some of these functions for a free moving camera that can place and destroy blocks. Have a look there to see how these functions are implemented.
+The VoxelmetricExample class uses some of these functions for a free moving camera that can place and destroy blocks. Have a look there to see how these functions are implemented.
 
 Eventually we should have more examples with advanced features like bombs and building.
