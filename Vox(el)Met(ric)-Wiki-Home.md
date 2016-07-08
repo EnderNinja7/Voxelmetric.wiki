@@ -2,13 +2,22 @@
 
 The features are pretty much the same as Voxelmetric, But now I have just added gravity. Will now add forces for proper walking and jumping.
 
-## To-Do List
-
-Add proper gravity **Done**
-Add Forces for proper walking and jumping
-Add more block types
-Add Inventory System
-Add simple AI
-Add Main Menu
-Add Pause Menu
-Improve Performance
+ To-Do List -
+---
+1. Add proper gravity **Done**
+---
+2.Add Forces for proper walking and jumping
+___
+3.Add more block types
+___
+4.Add Inventory System
+***
+5.Add simple AI
+___
+6.Add Main Menu
+___
+7.Add Pause Menu
+___
+8.Improve Performance
+___
+___
