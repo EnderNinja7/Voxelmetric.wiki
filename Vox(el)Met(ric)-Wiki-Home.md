@@ -1,6 +1,6 @@
 # Welcome to the Vox(el)met(ric) wiki!
 
-The features are pretty much the same as Voxelmetric, But now I have just added gravity. Will now add forces for proper walking and jumping.
+The features are pretty much the same as Voxelmetric, But now I have just added gravity and walking and jumping. Will now add new blocks like bricks etc.
 
  To-Do List -
 ---
