@@ -6,7 +6,7 @@ The features are pretty much the same as Voxelmetric, But now I have just added 
 ---
 1. Add proper gravity **Done**
 ---
-2.Add Forces for proper walking and jumping
+2.Add Forces for proper walking and jumping **Done**
 ___
 3.Add more block types
 ___
